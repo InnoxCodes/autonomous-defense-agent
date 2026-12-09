@@ -2,12 +2,12 @@
 
 AADA is an AI-powered SOC agent. It takes in raw security logs, figures out what's an attack, reasons about it with an LLM that's grounded in a cybersecurity knowledge base, scores the risk, and either recommends or (within policy) executes a remediation — always with a human in the loop and everything logged.
 
-[![Backend CI](https://github.com/pranjalm37/autonomous-defense-agent/actions/workflows/backend-tests.yml/badge.svg)](https://github.com/pranjalm37/autonomous-defense-agent/actions/workflows/backend-tests.yml)
-[![Frontend build](https://github.com/pranjalm37/autonomous-defense-agent/actions/workflows/frontend-build.yml/badge.svg)](https://github.com/pranjalm37/autonomous-defense-agent/actions/workflows/frontend-build.yml)
+[![Backend CI](https://github.com/InnoxCodes/autonomous-defense-agent/actions/workflows/backend-tests.yml/badge.svg)](https://github.com/InnoxCodes/autonomous-defense-agent/actions/workflows/backend-tests.yml)
+[![Frontend build](https://github.com/InnoxCodes/autonomous-defense-agent/actions/workflows/frontend-build.yml/badge.svg)](https://github.com/InnoxCodes/autonomous-defense-agent/actions/workflows/frontend-build.yml)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue)](https://www.python.org/downloads/release/python-3110/)
-[![License: MIT](https://img.shields.io/github/license/pranjalm37/autonomous-defense-agent)](LICENSE)
+[![License: MIT](https://img.shields.io/github/license/InnoxCodes/autonomous-defense-agent)](LICENSE)
 
-**[Try the live demo →](https://pranjalm37.github.io/autonomous-defense-agent/)** Stage an attack in your browser and watch it get detected, scored and held for approval. No install; the detection rules and approval policy are ported to JavaScript with the same thresholds as the service.
+**[Try the live demo →](https://InnoxCodes.github.io/autonomous-defense-agent/)** Stage an attack in your browser and watch it get detected, scored and held for approval. No install; the detection rules and approval policy are ported to JavaScript with the same thresholds as the service.
 
 ---
 

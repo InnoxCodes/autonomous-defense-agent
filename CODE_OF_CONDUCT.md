@@ -52,7 +52,7 @@ representing the community in public spaces.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported by contacting the maintainer, [@pranjalm37](https://github.com/pranjalm37),
+reported by contacting the maintainer, [@InnoxCodes](https://github.com/InnoxCodes),
 directly through GitHub. All complaints will be reviewed and investigated
 promptly and fairly.
 

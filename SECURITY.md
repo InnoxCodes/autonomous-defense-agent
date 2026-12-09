@@ -13,7 +13,7 @@ Security fixes land there.
 
 ## Reporting a vulnerability
 
-Open a [GitHub issue](https://github.com/pranjalm37/autonomous-defense-agent/issues)
+Open a [GitHub issue](https://github.com/InnoxCodes/autonomous-defense-agent/issues)
 describing the problem. For most things in a project like this (a detection
 rule that misses an obvious case, a guardrail that doesn't hold, an auth
 check that's missing) a public issue is fine.
